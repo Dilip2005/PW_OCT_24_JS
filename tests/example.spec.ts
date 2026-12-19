@@ -9,7 +9,7 @@ test('has title', async ({ page }) => {
 
 test('get started link', async ({ page }) => {
   await page.goto('https://playwright.dev/');
-
+//Use xpath  for clicking the element or create new function and reuse
   // Click the get started link.
   await page.getByRole('link', { name: 'Get started' }).click();
 
