@@ -34,8 +34,9 @@ git push -u origin main /master
 git remote add origin https://github.com/Dilip2005/PW_OCT_24_JS.git
 git branch -M main
 git push -u origin main
+git pull
 
-
+-> git add tests\example.spec.ts
 
 Git & GitHub Command Scenarios Cheat Sheet
 1. Configure Git
